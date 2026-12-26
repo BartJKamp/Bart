@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <title>White king</title>
+  <path fill="#fff" d="M128 16L212 138L174 180L141 147L141 192L172 232L84 232L115 192L115 147L82 180L44 138Z"/>
+  <path fill="none" stroke="#000" stroke-width="5" stroke-linejoin="miter" stroke-miterlimit="10" d="M128 196L172 232M128 196L84 232M128 147L128 16M128 147L179.22 90.39M128 147L76.78 90.39M128 113L165.93 71.08M128 113L90.07 71.08M128 79L152.63 51.78M128 79L103.37 51.78M157.5 163.5L198.42 118.27M98.5 163.5L57.58 118.27"/>
+  <path fill="none" stroke="#000" stroke-width="8" stroke-linejoin="miter" stroke-miterlimit="10" d="M128 16L212 138L174 180L141 147L141 192L172 232L84 232L115 192L115 147L82 180L44 138Z"/>
+</svg>
